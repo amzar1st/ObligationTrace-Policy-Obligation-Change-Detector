@@ -1,0 +1,16 @@
+{
+  "name": "Demo service terms",
+  "topic": "Customer notification deadline",
+  "versions": [
+    {
+      "text": "Customer must notify Provider within 30 days.\nProvider must encrypt records.",
+      "sha256": "f2eb0c10e3c2e4ef5df2687914bfff8fe861decb4f1673f05061f4529b07a577",
+      "source": "synthetic:terms-v1"
+    },
+    {
+      "text": "Customer must notify Provider within 10 days.\nProvider must encrypt records.",
+      "sha256": "5c844ed8a262a212b64cd2751cfe0928155d4c14843067b51bed7b572c30f86c",
+      "source": "synthetic:terms-v2"
+    }
+  ]
+}
