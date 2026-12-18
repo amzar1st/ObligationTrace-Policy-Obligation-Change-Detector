@@ -5,9 +5,12 @@ Checked: 2026-12-18 (Sri Lanka time).
 - Implementation source commit: [48b581a9e43cba7f1e6fb31ea94c26128e4f64a5](https://github.com/amzar1st/ObligationTrace-Policy-Obligation-Change-Detector/commit/48b581a9e43cba7f1e6fb31ea94c26128e4f64a5)
 - Local tests: 36 passed (mocked GenVM boundary), Python syntax compile passed.
 - Studio: the exact contract source was imported as `obligation_trace.py` using the built-in account. No external wallet was connected.
-- Deployment: **not completed**. Stable Studio displayed zero validators; Clarke and Bradbury connections displayed no available validators and could not load the contract schema. Studio API requests returned HTTP 429. No contract deployment transaction was sent.
-- Contract explorer URL: not yet available. Do not claim deployment or use a fabricated Explorer URL.
-- Remaining steps: once the network and schema are available, deploy the source, verify successful receipt and contract address, run the demo, record final state and exact Explorer contract URL.
+- Deployment: **successful on Studionet** (chain 61999, Normal / Full Consensus). GenLayer Studio reported Contract deployed; the Explorer displayed constructor GenVM result SUCCESS, consensus Accepted, transaction status ACCEPTED.
+- Contract: `0x7725DFaEAef0bC39560E024B0D8deC9877ac4812`
+- Explorer contract URL: https://explorer-studio.genlayer.com/address/0x7725DFaEAef0bC39560E024B0D8deC9877ac4812
+- Deployment transaction: https://explorer-studio.genlayer.com/tx/0x9c2a878b6e09cefdd1dbb6f439f1c78796284e340d6f04dacb4f3bcfde73bf82
+- Creator: `0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C` (Studio built-in account).
+- Explorer displayed creation on Dec 18, 2026 at 10:16:24 AM. Verified directly in Studio and Explorer. Finality beyond ACCEPTED and the live policy assessment demo have not yet been verified.
 
 ## Submission draft (Intelligent Contracts category)
 
@@ -17,4 +20,4 @@ Checked: 2026-12-18 (Sri Lanka time).
 
 **Repository:** https://github.com/amzar1st/ObligationTrace-Policy-Obligation-Change-Detector
 
-**Required evidence:** Add the actual deployed GenLayer Explorer contract URL after deployment.
+**Required evidence (verified contract URL):** https://explorer-studio.genlayer.com/address/0x7725DFaEAef0bC39560E024B0D8deC9877ac4812
